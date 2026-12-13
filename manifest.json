@@ -1,0 +1,10 @@
+{
+  "id": "mode-switch-anchor",
+  "name": "Mode Switch Anchor",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Keeps the visible text at the same screen position when switching between Live Preview and Reading view.",
+  "author": "sidhantunnithan",
+  "authorUrl": "https://github.com/sidhantunnithan",
+  "isDesktopOnly": true
+}
